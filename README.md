@@ -472,7 +472,7 @@ Please keep solutions and flags out of issues and pull requests.
 
 ## Authors
 
-[Aleix Pascual](https://github.com/apascual-sec) and Álvaro Berná.
+[Aleix Pascual](https://github.com/apascual-sec) and [Álvaro Berná](https://github.com/alvaroblfzz).
 
 ## License
 
